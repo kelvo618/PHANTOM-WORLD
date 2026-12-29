@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <meta name="description" content="PHANTOM WORLD — Your world. Your rules. No limits.">
+  <title>PHANTOM WORLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main id="intro" class="intro-screen">
+    <div class="intro-grid"></div>
+    <div class="intro-content">
+      <div class="brand-mark"><span class="mark-core">P</span></div>
+      <p class="eyebrow">A NEW DIGITAL FRONTIER</p>
+      <h1>PHANTOM<span>WORLD</span></h1>
+      <p class="intro-line">YOUR WORLD. YOUR RULES. <b>NO LIMITS.</b></p>
+      <button id="enterBtn" class="primary-btn">ENTER THE WORLD <span>↗</span></button>
+      <p class="intro-foot">EST. FOR THE UNLIMITED</p>
+    </div>
+    <div class="scan-line"></div>
+  </main>
+
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="wordmark" href="#" aria-label="Phantom World home"><span class="mini-mark">P</span><span>PHANTOM<b>WORLD</b></span></a>
+      <div class="side-label">YOUR UNIVERSE</div>
+      <nav id="mainNav" class="main-nav">
+        <button class="nav-item active" data-view="overview"><span>◈</span> Overview</button>
+        <button class="nav-item" data-view="social"><span>◎</span> Phantom Social</button>
+        <button class="nav-item" data-view="ai"><span>✳</span> Phantom AI</button>
+        <button class="nav-item" data-view="arena"><span>⌁</span> Phantom Arena</button>
+        <button class="nav-item" data-view="market"><span>◇</span> Phantom Market</button>
+        <button class="nav-item" data-view="studio"><span>▧</span> Phantom Studio</button>
+        <button class="nav-item" data-view="vault"><span>▣</span> Phantom Vault</button>
+        <button class="nav-item" data-view="connect"><span>⌘</span> Phantom Connect</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span>ALL SYSTEMS READY</span>
+        <button id="settingsBtn" class="settings-link">⚙ Settings</button>
+      </div>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">PHANTOM WORLD <span>/</span> <b id="currentSection">OVERVIEW</b></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+          <button class="icon-btn notification-btn" id="noticeBtn" aria-label="Notifications">♧<i></i></button>
+          <button class="profile-chip" id="profileBtn"><span class="avatar">P</span><span id="profileName">Guest</span><b>⌄</b></button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section id="overviewView" class="view active-view">
+          <div class="hero-panel">
+            <div class="hero-copy">
+              <p class="eyebrow">WELCOME TO YOUR UNIVERSE</p>
+              <h2>Go beyond<br><span>ordinary.</span></h2>
+              <p>One universe. Endless possibilities. Explore the tools, communities and experiences waiting inside PHANTOM WORLD.</p>
+              <button class="outline-btn" data-jump="social">EXPLORE THE UNIVERSE <span>→</span></button>
+            </div>
+            <div class="orbital-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="planet"></div><div class="planet-glow"></div><div class="orbit-label">P.W / 001</div></div>
+            <div class="hero-index">01 <span>—</span> 07</div>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">THE ECOSYSTEM</p><h3>Choose your destination</h3></div><span class="muted">7 DIVISIONS · ONE IDENTITY</span></div>
+          <div class="module-grid" id="moduleGrid"></div>
+          <div class="bottom-grid">
+            <div class="panel announcement"><p class="eyebrow">TRANSMISSION / 001</p><h3>The universe is yours to shape.</h3><p>PHANTOM WORLD is the foundation. New experiences and features can be added as the platform grows.</p><span class="tag">FOUNDATION BUILD</span></div>
+            <div class="panel quick-panel"><p class="eyebrow">QUICK ACCESS</p><button data-jump="ai">✳ &nbsp; Open PHANTOM AI <span>↗</span></button><button data-jump="vault">▣ &nbsp; Open PHANTOM VAULT <span>↗</span></button><button data-jump="settings">⚙ &nbsp; Personalise experience <span>↗</span></button></div>
+          </div>
+        </section>
+        <section id="moduleView" class="view">
+          <div class="module-header"><p class="eyebrow" id="moduleEyebrow">PHANTOM DIVISION</p><h2 id="moduleTitle">PHANTOM SOCIAL</h2><p id="moduleDescription"></p></div>
+          <div class="module-workspace panel" id="moduleWorkspace"></div>
+        </section>
+        <section id="settingsView" class="view">
+          <div class="module-header"><p class="eyebrow">SYSTEM PREFERENCES</p><h2>CONTROL CENTRE</h2><p>Shape the way your universe looks and feels.</p></div>
+          <div class="panel settings-panel">
+            <label>Display name<input id="displayNameInput" maxlength="24" placeholder="Enter your display name"></label>
+            <label>Accent intensity<select id="accentSelect"><option value="blue">Electric blue</option><option value="ice">Ice silver</option><option value="violet">Phantom violet</option></select></label>
+            <button id="saveSettings" class="primary-btn">SAVE PREFERENCES</button>
+            <p class="muted small">Preferences are saved in this browser on this device.</p>
+          </div>
+        </section>
+      </div>
+      <footer class="footer"><span>PHANTOM WORLD © <span id="year"></span></span><span>YOUR WORLD. YOUR RULES. NO LIMITS.</span><span class="live-indicator">● LOCAL PREVIEW</span></footer>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
